@@ -85,7 +85,10 @@ main{
     }
 }
 @media(max-width: 1250px) {
-    grid-template-columns: repeat(2,1fr);
+    #termekek{
+        grid-template-columns: repeat(2,1fr);
+
+    }
 }
 
 html{
